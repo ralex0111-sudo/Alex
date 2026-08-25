@@ -1,0 +1,198 @@
+*{
+    padding: 0%;
+    margin: 0%;
+}
+
+nav
+{
+    background-color: rgba(7, 7, 149, 0.892);
+    color:white;
+    padding: 15px;
+}
+h3{
+    padding-left: 15px;
+}
+a{
+    color: white;
+    padding-left: 20px;
+    text-decoration: none;
+}
+li,ul,h3
+{
+    display: inline;
+}
+ul
+{
+    margin-left: 60%;
+}
+a:hover{
+    color:red;
+}
+.part1
+{
+background-image: url(./nature2.jpg);
+background-size: cover;
+background-position: center;
+height : 480px;
+}
+h1,h4
+{
+    color:white;
+
+}
+button
+{
+    background-color: yellow;
+    color: black;
+    border: none;
+    width: 120px;
+    height: 40px;
+    margin-top: 10px;
+   
+}
+.one
+{
+    text-align: center;
+    padding-top: 150px;
+}
+
+.popular
+{
+margin-left: 650px;
+margin-top: 25px;
+}
+.tour img
+{  
+    padding-top:5px; 
+    height: 200px;
+    width: 320px;
+    margin-top: 15px;
+    box-shadow: 0 25px 0 rgb(237, 230, 230);
+    border-radius:4px;
+}
+.tour
+{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    gap: 15px;
+}
+
+.package
+{
+margin-left: 680px;
+margin-top: 25px;
+}
+
+.stay
+{
+    margin-top: 15px;
+    display: flex;
+    justify-content: center;
+    gap:10px;
+}
+
+
+
+.basic
+{  text-align: center;
+   height: 120PX;
+    width: 310PX;
+    border:5px solid whitesmoke;
+    padding-top:25px;
+}
+
+.standard
+{  text-align: center;
+   height: 120PX;
+    width: 310PX;
+    border:5px solid whitesmoke;
+    padding-top:25px;
+}
+
+.prem
+{  text-align: center;
+   height: 120PX;
+   width: 310PX;
+   border:5px solid whitesmoke;
+   padding-top:25px;
+}
+.select
+{
+    background-color: rgb(8, 8, 86);
+    color: white;
+    height: 30px;
+    width:60px;
+}
+   
+
+.back
+{   margin-top: 10px;
+    border: 1px dashed rgb(246, 233, 233) ;
+    height: 550px;
+    width: 1500px;
+}
+.travel
+{
+margin-left: 680px;
+margin-top: 40px;
+}
+.world
+{
+  display: grid;
+  grid-template-columns: 320px 320px 320px;
+  grid-template-rows: 200px 200px 200px; 
+  margin-left: 270px;
+  gap: 10px;
+  padding-top: 15px;
+}
+.world img
+{
+    height: 100%;
+    width:100%;
+}
+.contact
+{
+    margin-left: 700px;
+    margin-top: 15px;
+}
+.us
+{
+    text-align: center;
+}
+input
+{
+    height: 30px;
+    width: 350px;
+    margin-top:10px;
+ 
+}
+textarea{
+    height: 30px;
+    width: 350px;
+    margin-top: 5px;
+ 
+}
+.send
+{
+    height: 30px;
+    width: 352px;
+    margin-top: 5px;
+    background-color: rgb(20, 20, 122);
+    color: white;
+
+}
+.last
+{
+    height: 40px;
+    object-position: auto;
+    margin-top: 20px;
+    background-color: rgb(20, 20, 122);
+    color: white;
+
+}
+p
+{
+    text-align: center;
+    padding-top: 10px;
+}

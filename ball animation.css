@@ -1,0 +1,25 @@
+.ball
+{
+    height: 100px;
+    width: 100px;
+    background-color:blue;
+    border-radius: 50%;
+    margin-left: 45%;
+    animation-name: move;
+    animation-duration: 2s;
+    animation-direction: alternate;
+    animation-iteration-count: infinite;
+}
+@keyframes move {
+0%
+{
+    transform: translateY(0);
+}
+50%{
+    transform: translateY(620px);
+}
+100%
+{
+    transform: translateY(0);
+}
+}

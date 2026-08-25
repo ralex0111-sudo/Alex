@@ -1,0 +1,27 @@
+.one
+{
+    padding:5px;
+    border:solid black;
+    height: fit-content;
+    width: fit-content;
+    border-radius: 10px;
+
+}
+.two
+{
+    margin-left:5px;
+    padding-left: 10px;
+    padding-bottom:10px;
+    border:dashed gray;
+    height: 200px;
+    width: 330px;
+}
+.three
+{
+    text-align: center;
+}
+img
+{
+    border-radius: 80px;
+    border:solid blue;
+}

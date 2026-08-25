@@ -1,0 +1,74 @@
+*{
+    padding: 0%;
+    margin: 0%;
+}
+.one
+{
+    position: sticky;
+    top: 0px;
+}
+nav
+{
+    background-color: black;
+    color: white;
+    padding: 10px;
+
+}
+h1,ul,li
+{
+    display: inline;
+}
+
+ul
+{
+    margin-left: 90%;
+}
+.two
+{
+    margin-top: 30px;
+    padding-left: 20px;
+}
+img
+{  
+    width: 200px;
+    height: 200px;
+}
+.three
+{
+    text-align: center;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.8);
+    margin-top: 10%;
+    width: 400px;
+    height: 300px;
+    border-radius: 12px;
+    position: relative;
+    left: 35%;
+}
+.four
+{
+    margin-top: 10%;
+}
+button
+{
+    background-color: blue;
+    color: white;
+
+    border-radius: 20px;
+    height: 50px;
+    width: 80px;
+    
+    
+    position: relative;
+    left: 1400px;
+    
+}
+.five
+{
+    position: fixed;
+    bottom: 50px;
+    
+}
+.alex
+{
+background-color: red;
+}

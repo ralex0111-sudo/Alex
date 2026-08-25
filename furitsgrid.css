@@ -1,0 +1,31 @@
+*
+{
+    padding:2px;
+    margin: 0px;
+}
+
+.container
+{
+    display: grid;
+    grid-template-columns: 1fr 1fr 2fr;
+    grid-template-rows: 200px 200px 200px;
+    gap: 5px;
+}
+.container img{
+    width: 100%;
+    height:100%;
+
+} 
+.watermalon
+{
+    grid-row: span 2;
+}
+.orange
+{
+    grid: column span 2;
+
+}
+.pappaya
+{
+    grid-column: span 2;
+}

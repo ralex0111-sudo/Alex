@@ -1,0 +1,24 @@
+.box1
+{
+    width: 200px;
+    height: 200px;
+    background-color: blue;
+}
+
+.box2
+{
+    width: 200px;
+    height: 200px;
+    background-color:black;
+    margin-top: 2px;
+    transition-duration: 15s;
+  
+    
+}
+
+.box2:hover
+{
+width: 500px;
+height:500px;
+background-color: blueviolet;
+}

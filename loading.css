@@ -1,0 +1,34 @@
+.loading
+{
+
+    width: 150px;
+    height: 150px;
+    border: 10px solid rgb(221, 206, 206);
+    border-top: 10px solid blue;
+    border-radius: 50%;
+    animation-name: round;
+    animation-duration: 1s;
+    animation-iteration-count: infinite;
+    transition-timing-function: linear;
+   }
+   .container{
+    margin-top: 20%;
+    padding-left: 45%;
+   }
+
+   @keyframes round {
+    0%
+    {
+      transform: rotate(0deg);
+
+    }
+    100%
+    {
+        transform: rotate(360deg);
+   }
+   0%
+    {
+      transform: rotate(0deg);
+
+    }
+}

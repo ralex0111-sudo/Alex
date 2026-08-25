@@ -1,0 +1,38 @@
+body{
+background-color: darkblue;
+}
+.container
+{
+    margin-left: 30%;
+    padding-top: 10%;
+    display:grid;
+    justify-content:
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: 100px 100px 100px;
+    gap : 10px;
+    width : 550px;
+}
+.green
+{
+    background-color: lawngreen;
+}
+.red
+
+{
+background-color: red;
+}
+.orange
+{
+    background-color: orange;
+}
+.a{
+    grid-row: 1/4;
+}
+.b{
+    grid-column: 2/4;
+}
+.f
+{
+    grid-column: 4;
+    grid-row:2/4;
+}
