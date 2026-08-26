@@ -1,0 +1,165 @@
+What is a variable in JavaScript?
+variable is a container to store the value.
+
+What are the three keywords used to create variables?
+  var
+  let
+  const
+
+Write the syntax to create a variable using var
+  variable type variable name = value;
+  ie var b =11;
+
+Write the syntax to create a variable using let.
+  variable type variable name = value;
+  ie let a =100;
+
+Write the syntax to create a variable using const.
+ variable type variable name = value;
+  ie const d=100;
+
+What is declaration?
+ declaring a variable type with variable name ie var a let b const c is called declaration
+
+What is initialization?
+ giving values to the variable name.
+
+What is reassignment?
+changing the value after giving its first value
+
+What is redeclaration?
+same value given again 
+ex var a =10;
+   var a =10;
+
+Which keyword allows redeclaration?
+var
+
+Which keyword allows reassignment?
+var
+
+Which keyword requires initialization when declared?
+var let
+
+Identify the declaration and initialization:
+let age = 25;
+ let age ---> declaration
+ 25 --->initialization
+
+What is the value of a?
+ 100
+
+What will be the output?
+10
+
+What will be the output?
+20
+
+What will be the output?
+30
+
+Write a var variable named name with the value "John"
+ var name = "john";
+
+Create a var variable named price with the value 500
+ var price = 500
+
+Reassign price from 500 to 1000.
+ var num = 500;
+  num =1000;
+What will be the output?
+100
+
+Can a var variable be reassigned?
+yes
+
+Can a var variable be redeclared?
+yes
+
+Write an example of var redeclaration.
+var alex=10;
+var alex=15;
+
+Create a let variable named age with the value 25.
+let age=25;
+
+What will be the output?
+30
+
+Can a let variable be reassigned?
+yes
+
+Can a let variable be redeclared?
+no
+
+Find the error:
+same variable name has been redeclared
+
+Create a let variable called city and assign "Chennai".
+ let city ="Chennai";
+
+ Change the value of city to "Salem".
+  city ="salem";
+
+What will be the output?
+50
+
+Write a let variable called salary with the value 25000.
+ let salary = 25000;
+Reassign salary to 30000
+salary=30000;
+
+Create a const variable called pi with the value 3.14
+ const pi=3.14;
+Can a const variable be reassigned?
+NO
+Can a const variable be redeclared?
+no
+
+What is wrong with this code?
+variable name has been reassigned we cannot reassigned variable name in const
+
+What happens here?
+error
+variable name has been reassigned we cannot reassigned variable name in const and also cant 
+change the value
+
+Create a const variable called country with the value "India".
+ const country ="india";
+
+What will be the output?
+100
+
+Which keyword should you use if the value should not be reassigned?
+const
+
+What is the difference between let and const?
+in let we can Reassign the value 
+in const we cannot Reassign or redeclare the value
+
+What is the difference between var and const?
+in var we can do Reassign redeclare
+in const we cannot Reassign or redeclare the value
+
+Write JavaScript code to print Hello World using console.log().
+var a="Hello world";
+console.log(a);
+
+Write JavaScript code to print the number 500 using console.log().
+var b = 500;
+console.log(b);
+
+What is the purpose of console.warn()?
+it will give the warning data to the users
+
+What is the purpose of console.error()?
+it will give the erroer handling data with the symbols to the users
+
+What is the purpose of each?
+alert()-it will give the popup to the users
+prompt()-it use to get the data from the users
+confirm()-ask conformation to the users ex yes or no
+document.writeln()-it show the output directly to users in the browser
+console.log()-print the statement
+
+
